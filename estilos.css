@@ -27,3 +27,4 @@ nav details[open] div{animation:entra .3s}details[open] p{animation:entra .35s}.
 fieldset{border:1px solid var(--l);border-left:4px solid var(--o);padding:20px 24px;margin:22px 0}legend{font-weight:700;padding:0 8px}fieldset label{display:block;padding:11px 14px;margin:8px 0;border:1px solid var(--l);cursor:pointer}fieldset label:hover{background:#f3f5f9}
 .ok,.mala{display:none;font-weight:700;padding:10px 14px}.ok{background:#e4f4ea;color:#11633a}.mala{background:#fcebec;color:#9d1f2d}fieldset:has(.si:checked) .ok,fieldset:has(.no:checked) .mala{display:block;animation:entra .3s}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.mini{aspect-ratio:4/3;background-size:cover;background-position:center;transition:transform .5s}.card:hover .mini{transform:scale(1.07)}
