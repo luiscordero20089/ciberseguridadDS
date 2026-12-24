@@ -1,0 +1,15 @@
+Coloca aqui fotos JPG con estos nombres (horizontales):
+amenazas.jpg
+casos.jpg
+contrasenas.jpg
+datos.jpg
+dispositivos.jpg
+glosario.jpg
+identificar.jpg
+index.jpg
+introduccion.jpg
+legal.jpg
+medidas.jpg
+proyecto.jpg
+recursos.jpg
+test.jpg
